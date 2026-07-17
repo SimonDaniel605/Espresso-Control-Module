@@ -3665,7 +3665,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "STPIC6C595:SO016-150"
 			(at 176.53 43.18 0)
 			(effects
 				(font
