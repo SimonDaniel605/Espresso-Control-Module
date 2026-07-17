@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "STPIC6C595")(type "KiCad")(uri "${KIPRJMOD}/Imported Parts/STPIC6C595")(options "")(descr ""))
+)
